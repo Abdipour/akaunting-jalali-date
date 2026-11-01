@@ -69,7 +69,7 @@
                         <div class="sm:col-span-3 rounded-lg cursor-pointer text-center py-2 px-2">
                             <label class="cursor-pointer">
                                 <div @click="form.template='persian'" class="flex flex-col items-center">
-                                    <img src="{{ asset('modules/JalaliDate/img/persian_preview.png') }}" class="h-60 my-3" alt="Persian" />
+                                    <img src="{{ asset('modules/JalaliDate/Resources/assets/img/persian_preview.png') }}" class="h-60 my-3" alt="Persian" />
 
                                     <div class="flex items-center space-x-2 rtl:space-x-reverse">
                                         <input type="radio" name="template" value="persian" v-model="form._template">
