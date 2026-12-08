@@ -1,0 +1,12 @@
+{
+  "release-type": "simple",
+  "include-v-in-tag": true,
+  "changelog-path": "CHANGELOG.md",
+  "extra-files": [
+    {
+      "type": "json",
+      "path": "module.json",
+      "jsonpath": "$.version"
+    }
+  ]
+}
