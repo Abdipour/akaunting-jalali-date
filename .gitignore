@@ -16,7 +16,7 @@ yarn.lock
 /.vscode/
 .vscode/*
 /.idea/
-/.github/
+/.github/copilot-instructions.md
 
 # Operating System files
 .DS_Store
