@@ -1,7 +1,7 @@
 {
   "alias": "jalali-date",
   "icon": "edit_calendar",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "active": 1,
   "providers": [
     "Modules\\JalaliDate\\Providers\\Event",
@@ -81,6 +81,9 @@
   ],
   "extra-modules": {},
   "routes": {
-    "redirect_after_install": ["settings.module.edit", "jalali-date"]
+    "redirect_after_install": [
+      "settings.module.edit",
+      "jalali-date"
+    ]
   }
 }
