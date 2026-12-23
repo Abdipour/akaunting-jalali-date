@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.1](https://github.com/Abdipour/akaunting-jalali-date/compare/v2.1.0...v2.1.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* update morilog/jalali version to ^3.4.2 and improve installer error handling ([347c020](https://github.com/Abdipour/akaunting-jalali-date/commit/347c020bf1f2cc282db59e66e827399811209549))
+
 ## [2.1.0](https://github.com/Abdipour/akaunting-jalali-date/compare/v2.0.0...v2.1.0) (2026-12-08)
 
 

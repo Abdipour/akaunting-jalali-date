@@ -1,7 +1,7 @@
 {
   "alias": "jalali-date",
   "icon": "edit_calendar",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "active": 1,
   "providers": [
     "Modules\\JalaliDate\\Providers\\Event",
