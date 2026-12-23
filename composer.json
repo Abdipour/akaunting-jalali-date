@@ -1,9 +1,9 @@
 {
   "require": {
-    "morilog/jalali": "^3.4",
-    "nesbot/carbon": "^2.73"
+    "morilog/jalali": "^3.4.2"
   },
   "replace": {
+    "nesbot/carbon": "*",
     "guzzlehttp/guzzle": "*",
     "guzzlehttp/psr7": "*",
     "laravel/framework": "*",
